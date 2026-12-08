@@ -1,2 +1,5 @@
-# smart-ev-charging-management-optimization
-A Smart EV Charging Management and Optimization System using Python, Data Analysis and Machine Learning to analyze EV charging patterns and support efficient charging management.
+## Dataset
+The dataset used in this project was obtained from an external source.
+It is not included in this repository.
+
+Please refer to the original dataset source for access and usage permissions.
